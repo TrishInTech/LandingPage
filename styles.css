@@ -42,17 +42,18 @@
     border: 1px gray solid;
     background-color: var(--main-color);
   }
-  #Features{
+  #features{
     margin-bottom: 50px;
     margin-top: 50px;
+    margin-left: 20px;
   }
   h3, .prices h4{
     margin-bottom: 0;
   }
-  #Features h2{
+  #features h2{
     margin-bottom: 0;
   }
-  #Features h2, p{
+  #features h2, p{
     margin-top: 0;
   }
   @media only screen and (max-width: 500px){
