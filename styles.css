@@ -1,0 +1,118 @@
+:root{
+    --main-color: rgb(203, 195, 227);
+  }
+  
+  #header{
+    position: fixed;
+    background-color: var(--main-color);
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    
+    
+  }
+  body{
+    margin:0;
+  }
+  #nav-bar
+  {
+    padding-right:30px;
+  }
+  #nav-bar .nav-link{
+    text-decoration: none;
+    color: black;
+    margin-right: 15px;
+  }
+  #nav-bar .nav-link:hover{
+    color: white;
+  }
+  
+  #email{
+    padding: 8px 25px;
+    border-radius: 10px;
+    border: 1px var(--main-color) solid;
+    margin-top: 130px;
+  }
+  #submit{
+    margin-left: 15px;
+    padding: 7px 15px;
+    border-radius: 5px;
+    border: 1px gray solid;
+    background-color: var(--main-color);
+  }
+  #Features{
+    margin-bottom: 50px;
+    margin-top: 50px;
+  }
+  h3, .prices h4{
+    margin-bottom: 0;
+  }
+  #Features h2{
+    margin-bottom: 0;
+  }
+  #Features h2, p{
+    margin-top: 0;
+  }
+  @media only screen and (max-width: 500px){
+     #header-img, .nav-link, #submit{
+      display: block;
+      margin: 5px;
+    }
+    #Pricing{
+    display: flex;
+    flex-direction: column;
+    }
+    .prices{
+      margin-bottom: 20px;
+    }
+    #email{
+   margin-top: 200px;
+    }
+    #video{
+      width: 450px;
+    }
+  }
+  
+  @media(min-width: 1010px){
+    #nav-bar{
+    margin-left: 30px;
+    }
+  }
+  #premium i{
+    font-size: 62px;
+  }
+  i{
+    font-size: 40px;
+    color: var(--main-color);
+  }
+  
+  #premium, #shipping, #quality{
+    display: flex;
+    flex-direction: row;
+    column-gap: 40px;
+    margin-bottom: 30px;
+  }
+  #Pricing{
+    display: flex;
+    column-gap: 40px;
+    margin-top: 50px;
+  }
+  .prices{
+    border: solid grey 1px;
+    border-radius: 5px;
+  }
+  .prices h4{
+    font-size: 30px;
+    margin-top: 0;
+    text-align: center;
+  }
+  .prices h2{
+    text-align: center;
+    margin-top: 0;
+    background-color: var(--main-color);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 5px;
+  }
